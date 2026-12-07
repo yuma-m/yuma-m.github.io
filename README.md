@@ -27,6 +27,8 @@ git submodule update --init
 hugo server -D
 ```
 
+Posts with a future `date` are not built until that date. Add `-F` to preview them locally.
+
 ## Deployment
 
-Pushing to `main` runs `.github/workflows/gh-pages.yml`, which builds the site and deploys it to GitHub Pages (source: GitHub Actions), served at `yuma.cloud`. Pull requests run the build only.
+Pushing to `main` runs `.github/workflows/gh-pages.yml`, which builds the site and deploys it to GitHub Pages (source: GitHub Actions), served at `yuma.cloud`. Pull requests run the build only. The workflow also runs daily at 00:05 JST, which publishes future-dated posts once their date arrives.

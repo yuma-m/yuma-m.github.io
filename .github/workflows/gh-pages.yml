@@ -6,6 +6,9 @@ on:
       - main
   pull_request:
   workflow_dispatch:
+  # Rebuild daily so future-dated posts go live on their date (00:05 JST)
+  schedule:
+    - cron: '5 15 * * *'
 
 permissions:
   contents: read
