@@ -259,4 +259,4 @@ Docker があればすぐに試せるので、ロボットの映像を MoQ で�
     この記事のデータ構造の説明は MoQT の用語をベースに、moq-lite での呼び方を併記しています。
     映像やカタログのフォーマットも同様で、MoQROS が使っている hang は moq.dev のフォーマットです。
     MoQROS は moq.dev の Rust 実装 (moq-net) を使っていて、接続時にリレーとプロトコルを交渉します。
-    `moq-relay` とは moq-lite で、Cloudflare のリレーのような MoQT のリレーとは MoQT (Cloudflare では draft-16 でテスト済み) で通信します。
+    `moq-relay` とは moq-lite で、Cloudflare のリレーのような MoQT のリレーとは MoQT (Cloudflare では draft-18 でテスト済み) で通信します。
