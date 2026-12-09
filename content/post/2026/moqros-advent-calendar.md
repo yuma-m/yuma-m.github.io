@@ -1,6 +1,7 @@
 +++
 title = "MoQROS: ROS メッセージを Media over QUIC で配信するライブラリ"
 date = 2026-12-12T00:00:00+09:00
+publishDate = 2026-12-11T00:00:00+09:00
 categories = [ "Tech" ]
 tags = [ "MoQ", "ROS 2", "Rust", "WebRTC" ]
 +++
